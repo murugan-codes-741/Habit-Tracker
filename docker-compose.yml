@@ -1,0 +1,19 @@
+services:
+  habit-tracker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: habit-tracker-app
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - DB_DIR=/app/server/data
+      - NODE_ENV=production
+    volumes:
+      - habit-tracker-db:/app/server/data
+    restart: unless-stopped
+
+volumes:
+  habit-tracker-db:
+    driver: local

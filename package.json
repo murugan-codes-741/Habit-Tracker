@@ -1,0 +1,14 @@
+{
+  "name": "habittracker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack habit tracker app ready for GitHub",
+  "scripts": {
+    "install:client": "npm install --prefix client",
+    "install:server": "npm install --prefix server",
+    "install:all": "npm run install:client && npm run install:server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client"
+  }
+}
